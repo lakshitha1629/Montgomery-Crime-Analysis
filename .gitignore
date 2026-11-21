@@ -218,3 +218,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Uncompressed local copy of the versioned gzip dataset
+/data/dataset_coursework1.csv
